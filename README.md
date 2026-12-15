@@ -32,6 +32,8 @@ First click **Code → Download ZIP** and unzip it.
 | Edge | Open `edge://extensions`, turn on **Developer mode**, click **Load unpacked**, pick the folder |
 | Firefox 140+ | Open `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on**, pick `manifest.json` |
 
+When you pick the folder, make sure you can see `manifest.json` inside it. GitHub's zip often has a folder inside a folder, so you may need to open it once and pick the inner one.
+
 Refresh any tabs that were already open. Firefox removes temporary add-ons when it closes.
 
 ## How to play
@@ -59,6 +61,7 @@ Your picks are remembered for each site.
 
 ## Troubleshooting
 
+- **"Manifest file is missing or unreadable"?** You picked a folder that doesn't directly contain `manifest.json`. Open it and pick the inner folder instead. If it's in OneDrive, right-click it and choose **Always keep on this device**, or move it somewhere like `C:\pet-my-laptop`.
 - **No animals?** Refresh the page, and check that you have at least one buddy in the menu.
 - **Still none?** Browsers block extensions on their own pages, such as settings and extension stores.
 - **Animals not moving?** If your computer is set to reduce motion, they stay still.
