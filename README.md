@@ -86,6 +86,10 @@ No build step: edit a file, reload the extension and refresh your tab.
 - More animals
 - Snacks to feed them
 
+## Inspiration
+
+Inspired by [SlugcatInMyWebsite](https://github.com/TristanPinzari/SlugcatInMyWebsite) by TristanPinzari, where Slugcats run, climb and jump around a web page. Pet My Laptop uses its own code and artwork.
+
 ## License
 
 [MIT](LICENSE)
