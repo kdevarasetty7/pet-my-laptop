@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pet My Laptop</title>
+<link rel="stylesheet" href="demo.css">
+<main>
+  <h1>Pet My Laptop</h1>
+  <p>Little blocky animals living on a web page. They walk, climb and jump between the boxes. Drag one to pick it up and throw it, or click it to give it a pet.</p>
+  <section id="panel" data-ledge>
+    <div class="bar">
+      <button id="add">Add buddy</button>
+      <label><input type="checkbox" id="collide"> Buddies collide</label>
+      <button id="clear">Remove all</button>
+    </div>
+    <ol id="rows"></ol>
+  </section>
+</main>
+<div class="ledge" data-ledge style="left:58%; bottom:40%">High ledge</div>
+<div class="ledge" data-ledge style="left:12%; bottom:14%">Low ledge</div>
+<div class="ledge" data-ledge style="left:72%; bottom:18%">Side ledge</div>
+<script src="demo-setup.js"></script>
+<script src="content.js"></script>
+<script src="demo.js"></script>
+</html>
